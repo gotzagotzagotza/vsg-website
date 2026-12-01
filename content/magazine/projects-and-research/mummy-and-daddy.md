@@ -2,7 +2,7 @@
 title: "MUMMY and DADDY — the life of the dead"
 date: 2026-05-27
 section: Projects & Research
-author: Bosko Begovic (Mark Fish)
+author: Mark Fish
 excerpt: "Text by Mark Fish inspired by the work of Joshua Goode — on skulls, hotel rooms, fossilised desire, and Bartosaurus as the end of history."
 cover: /assets/images/super-ego/joshua.webp
 ---

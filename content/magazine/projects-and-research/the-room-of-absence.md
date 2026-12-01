@@ -2,7 +2,7 @@
 title: "The Room of Absence — Elena Greta Falcini"
 date: 2025-10-12
 section: Projects & Research
-author: Bosko Begovic (Mark Fish)
+author: Mark Fish
 excerpt: "Text by Mark Fish inspired by the art project of Elena Greta Falcini — on presence, matter, the subject, and the room that fills itself with fiction."
 cover: /assets/images/projects/elena-greta-falcini_instax-format.jpg
 ---

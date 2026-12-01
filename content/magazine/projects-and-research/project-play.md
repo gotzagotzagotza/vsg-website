@@ -2,7 +2,7 @@
 title: "Project PLAY — Juan Antonio Cerezuela"
 date: 2025-10-12
 section: Projects & Research
-author: Bosko Begovic (Mark Fish)
+author: Mark Fish
 excerpt: "Three texts by Mark Fish responding to Project PLAY — Juan Antonio Cerezuela's residency in Belgrade, and the question of whether an artist can quit being an artist."
 cover: /assets/images/projects/img_6612.jpg
 instagram: "https://www.instagram.com/p/CcT8L8vqcZd/"
