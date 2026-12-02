@@ -159,6 +159,7 @@ ${body}
     <p>© Virtual Studio Groups ${new Date().getFullYear()}</p>
     <p>Founded during the pandemic — active since 2021 — 10+ countries</p>
   </div>
+  <p class="footer-notice" style="font-family:var(--font-mono);font-size:0.75rem;letter-spacing:0.04em;color:var(--gray-text);margin-top:1rem">Readers in Spain: this site may be unreachable for a few hours during LaLiga football matches, when Spanish internet providers block shared Cloudflare addresses. Nothing is wrong with the site — please try again after the match, or through a VPN.</p>
 </footer>
 
 <script src="/assets/js/main.js"></script>
