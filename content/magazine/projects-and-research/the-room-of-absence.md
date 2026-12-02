@@ -20,6 +20,14 @@ Elena Greta Falcini was one of the participants in the Virtual Artist in Residen
 
 ---
 
+Elena Greta Falcini asks whether she is "more of an alchemist than an artist". She invents her own materials, mixing plastics from her own recipes and never making the same one twice. The work Mark Fish responds to here is a room installation from 2020. A sample of one of her self-invented plastics was filmed under a laser microscope at up to 2000× magnification. A professor of plastics chemistry wrote the chemical formula for her material. In the room, beside the video and the formula, stood a pair of shoes, and nearby her dark, self-made material.
+
+Fish reads the room as a portrait of someone missing. Each of the three elements stands in for what cannot be seen or said. The video shows an image of matter that no human eye could ever see: we look through "the gaze of the electron". The formula translates the material into the language of chemistry, knowledge in place of the thing itself. The shoes are the most direct and the most mysterious: shoes with no one in them, the subject present only as absence. Fish calls the subject "something as nothing", and the room around these objects is *The Room of Absence*.
+
+Fish writes within Slavoj Žižek's reading of Hegel through the psychoanalyst Jacques Lacan. For Lacan, the Real is what escapes both image and language. Fish places Falcini's room exactly there, then turns to what does remain: the matter itself. Artists, he writes, "think in material", and her dark material achieves what thinking aims for: a form standing in its full autonomy. The text closes on a pun worth noticing. To the question "What is the MATTER with you?" the subject answers "I am NOT MATTER". Not "non-matter", he insists, but the absence that the matter makes visible.
+
+As with all of Fish's texts, read slowly; the wordplay is deliberate.
+
 ##### The Room of Absence
 
 'Being in one's shoes' is literally the catch. Strange shoes, more like a footprints in an alien matter. Than there is the formula of that matter and the image of IT. It is odd how in an attempt of assuming literal, which is the same as being literal, the horizon was breached and the view expended into the microscopic and symbolic realm. So, we have: a NO-ONE in his shoes; an image of nothing, or rather the interpretation of the gaze of the electron; and the latter stand in for it, the formula. There is the image, shoes and letters for what there isn't- the subject and it's strange object.
