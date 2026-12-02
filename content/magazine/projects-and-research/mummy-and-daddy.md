@@ -13,6 +13,16 @@ cover: /assets/images/super-ego/joshua.webp
 
 ---
 
+This text by Mark Fish was written in response to *Bartosaurus* by Joshua Goode. Goode is an artist and former archaeologist who invents ancient civilizations. He stages excavations and "discovers" artifacts that turn objects from his own childhood into relics of a mythical past. *Bartosaurus* is one of these: a fossil made on purpose, history manufactured in reverse.
+
+Fish starts somewhere ordinary: a hotel room where someone famous once stayed. It's an ordinary room, yet it becomes special, because a story attaches to it. The same happens with an ancient ruin, a pharaoh's sarcophagus, a skull, a dinosaur bone. Each is just a thing, until a story makes it someone. Fish uses two terms from Lacan here. The *object of desire* is the room, the bone, the skull. The *object-cause of desire* is the absent person or story we project into it, the part that makes us want it. When the two meet, it feels like love. Fish's sober verdict: our only real relationship with objects is with the fetish.
+
+*Bartosaurus* reverses all of this. A real fossil waits for its story to be written afterwards. Goode's fossil arrives with its story already known to everyone. It is "a famous person without a room". It doesn't create desire; it relieves us of it. For Fish, this is what art does: it engineers desire so precisely that we're freed from it. Every artwork, he writes, "ends and leads us nowhere", and that ending opens something new.
+
+Two words worth knowing. *Prosopopoeia* is the old rhetorical figure of giving a voice or face to someone absent or dead, which is what we do with every skull. The "superego injunction to enjoy" is Slavoj Žižek's term for the modern pressure to make pleasure a duty. As with all of Fish's texts, read slowly; the contradictions are deliberate.
+
+Mark Fish is the pen name of a writer and curator, artist and researcher.
+
 ##### Bartosaurus, Joshua Goode
 
 You go into the hotel room where the famous person had stayed. What is what? One is object, the other is the artifact. The room is just a room, same as every in that hotel, and same as all in our mind- room is a room, the tautology should suffice. The other ( object? )- the famous person- is somewhat interesting. It is a memory. Even if the room is referenced by some museum type exhibition of things that would stir up the memory, the room stays the same object. But, if you are the one whose memory gets stirred by the fact of once presence of someone famous, than that room becomes very specific, to the point of being special. That becomes object of desire which contains the object cause of desire (the memory of the famous one). Those two come as one, like in love.
