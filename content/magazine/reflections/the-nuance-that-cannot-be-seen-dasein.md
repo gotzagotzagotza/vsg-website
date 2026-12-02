@@ -47,6 +47,8 @@ Intricate system of layering hides one fact though. That all the layers are on t
 
 Observation brakes surface into layers. Art makes layers into a surface. Only the surfaces can be seen. What can be seen is what exists. Apart from what cannot be seen and has to be spoken of. And we are at art. It brings the real that cannot be fully notionally determined for the reality we look from.
 
+*Next in Layered: [(Gray) MATTER](/magazine/reflections/gray-matter/)*
+
 ---
 
 *¹ All Things Shining is a series of paintings of different sizes. Paintings consist of hundreds and hundreds of thin layers of colour. The paintings are quite subtle in their expression and very difficult to reproduce in a photography. The nuances created by the layers cannot be seen in a photo.*
