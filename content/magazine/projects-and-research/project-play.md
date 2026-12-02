@@ -36,7 +36,15 @@ To translate this research into an artistic work, I decided to visit as many cou
 
 ---
 
+Mark Fish followed Project P L A Y during the residency in Belgrade and wrote three texts in reaction to it. They are not reviews and not explanations of the project; they are written alongside it, as one more layer. Fish thinks within Slavoj Žižek's reading of Hegel through the psychoanalyst Jacques Lacan, and his texts are best read the way one watches a game: following the movement rather than the score, without the ambition of full understanding. The wordplay — PLAY almost like p r e y, the pass like fate — is not decoration but method: places where language thinks on its own.
+
+A few concepts he plays with. The injunction to enjoy: for Žižek, the command of our time is not "you must not" but "Enjoy!" Pleasure has become a duty, and nowhere more than for the Artist, who is entitled and obliged to enjoy being one. Symptom and sinthome: in Lacan, a symptom is a coded message, something that means and that one secretly enjoys; the sinthome is what remains when meaning runs out, a kernel one cannot even enjoy, only be. The surplus: the leftover object around which desire circles. In the third text, it is the ball itself.
+
+Read together, the three texts follow Cerezuela's own question — can I quit being an Artist? — and answer it: by moving from the Artist with a capital A (the title, the entitlement) to an artist who simply plays.
+
 #### Text 1 — by Mark Fish
+
+About this text: play against Enjoy! The child who plays is not yet anything, and that is the child's freedom. Moving from "I don't want to be an Artist" to "I want to be a basketball player" empties the Artist into a subject open to becoming, and the artwork, the surplus, goes to us.
 
 **P L A Y**
 
@@ -66,6 +74,8 @@ artist: "PLAY!"***
 
 #### Text 2 — by Mark Fish
 
+About this text: saying what you don't want still defines you; saying what you want opens onto the unknown of desire. The body pronounces the NO the mind cannot — you cannot be what you cannot become — and the seemingly random choice of basketball is, for Fish, the most precise decision possible: it makes the contradiction thinkable. The artist is the basketball player.
+
 **From Symptom to Sinthome\***,
 
 Or
@@ -93,6 +103,8 @@ The artist told me that in his training to become the basketball player he has a
 ---
 
 #### Text 3 — by Mark Fish
+
+About this text: the ball as surplus — an inert thing that exists only in movement, never possessed, only remembered as a moment of balance. Dropped into the structure of a game, it turns individuals into subjects and rules into life. And the pass, the ball finding its impossible way through, is the event that suddenly gives meaning to everything before it. Like fate. Like falling in love.
 
 **The Surplus Ball**
 
