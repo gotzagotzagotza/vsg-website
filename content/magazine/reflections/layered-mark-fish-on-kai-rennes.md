@@ -2,7 +2,7 @@
 title: "Layered: Mark Fish on the Works of Kai Rennes"
 date: 2026-08-07
 section: Reflections
-excerpt: "Introducing a new six-part series in VSG Magazine: texts written by Mark Fish alongside the paintings of artist Kai Rennes — not reviews, not explanations, but a written layer added to each work."
+excerpt: "Introducing a new five-part series in VSG Magazine: texts written by Mark Fish alongside the paintings of artist Kai Rennes — not reviews, not explanations, but a written layer added to each work."
 cover: /assets/images/exhibitions/kai-rennes-all-things-shining-2.jpg
 cover_caption: "Kai Rennes, All Things Shining (detail) — hundreds of transparent layers of paint."
 ---
@@ -13,7 +13,7 @@ cover_caption: "Kai Rennes, All Things Shining (detail) — hundreds of transpar
 
 ---
 
-Beginning with this issue, VSG presents a series of six texts by Mark Fish, each written in response to a work by the artist Kai Rennes. We publish them one per week, and we publish them with a caution: they are not reviews, not essays about the works, not explanations of them. They are something rarer — texts written alongside the works, in their manner, at their speed. Rennes paints in hundreds of transparent layers; Fish writes in them. The texts are, in a real sense, artworks themselves: a written layer added to each piece.
+Beginning with this issue, VSG presents a series of five texts by Mark Fish, each written in response to a work by the artist Kai Rennes. We publish them one at a time, and we publish them with a caution: they are not reviews, not essays about the works, not explanations of them. They are something rarer — texts written alongside the works, in their manner, at their speed. Rennes paints in hundreds of transparent layers; Fish writes in them. The texts are, in a real sense, artworks themselves: a written layer added to each piece.
 
 A word about the signature. Mark Fish is a pen name, and we say so openly. The reader will notice that this series keeps returning to erased faces and constructed identities — men whose features are blown out by the very flash with which they photograph themselves. An author who appears only by concealing himself is performing the same gesture. The pen name is not a disguise placed over the texts; it is their first layer.
 
@@ -37,7 +37,7 @@ So, how to read these texts? Slowly, and without the ambition of full understand
 
 The texts fail at common sense. So does art. That, Fish would insist, is not their weakness but their definition.
 
-## The Six Texts, Briefly
+## The Five Texts, Briefly
 
 For the reader who wants firmer ground before entering, here is what each text circles around. Consider these notes a map drawn from outside; the territory behaves differently.
 
@@ -45,16 +45,14 @@ For the reader who wants firmer ground before entering, here is what each text c
 
 **(Gray) Matter.** We look at washi paper and see a brain. Common sense says the appearance hides the real thing; Fish, following Hegel, says the opposite — there is nothing behind the appearance, and the gap between "it is paper" and "it is a brain" is the work itself. Identity works the same way: a "solid" thing is the hologram of all its appearances stacked together. Things become what they are through what they are not.
 
-**Discourse of the Artist.** The artist's true invention is not the image but the surface — a place where "nothing" can appear. Before the first cave drawing, the wall was only a wall; after it, it becomes a place where something stands where nothing was. That gesture — putting a mark where nothing was — is the birth of meaning itself, and the artist is the first to address others this way: art as the primal form of communication, before language.
-
 **"Andromeda?"** Men photograph themselves in mirrors and the camera flash erases their faces — the very act of showing oneself destroys identity. Rennes collages these overexposed non-faces into a galaxy: what is lost in every detail (the individual) returns as pattern (the whole). An artwork, Fish writes, is an answer to a question we don't know; it does not ask, it states — look, it is I who is asking.
 
 **The GO(l)D bar.** The Apple logo is one bite short of a whole apple — and that missing bite is exactly what makes it desirable: desire organizes itself around a lack. Gold stays gold in any shape, God stays God even in a man, the iThing stays whole even bitten — substance survives every form. The text's final movement, via Dave Chappelle and Žižek, pushes further: we only ever receive the partial thing through the hole in the wall, and we fantasize the whole behind it. That is desire, and that is the commodity.
 
 **The Reddish Eye.** An inversion of Descartes. "I think, therefore I am" becomes: the eye looks, but I cannot verify that it truly sees — so where I see, I cannot be sure that I am. "I am not, therefore I think": thinking begins exactly where being fails. The red-eye photo glitch is the perfect image for this — the camera's error shows us the eye as a thing, and the moment we see the seeing apparatus itself, the seamless "I" breaks. An appended note by the curator Zolt Kosma adds the second theme: art, like evolution, is born from error.
 
-Across all six, one movement repeats: something is always missing — the nuance, the face, the bite, the essence behind the appearance — and that missing piece is not a defect. It is the engine. Art, in these texts, is the practice of making the lack visible.
+Across all five, one movement repeats: something is always missing — the nuance, the face, the bite, the essence behind the appearance — and that missing piece is not a defect. It is the engine. Art, in these texts, is the practice of making the lack visible.
 
 ---
 
-*Part I of a six-part series. Read Part II: [The Nuance That Cannot Be Seen — DASEIN](/magazine/reflections/the-nuance-that-cannot-be-seen-dasein/) · Part III: [(Gray) MATTER](/magazine/reflections/gray-matter/).*
+*Introduction to a five-part series. Read Part 1: [The Nuance That Cannot Be Seen — DASEIN](/magazine/reflections/the-nuance-that-cannot-be-seen-dasein/) · Part 2: [(Gray) MATTER](/magazine/reflections/gray-matter/).*

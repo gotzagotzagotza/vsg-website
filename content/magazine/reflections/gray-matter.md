@@ -2,12 +2,12 @@
 title: "(Gray) MATTER"
 date: 2026-12-02
 section: Reflections
-excerpt: "The second text in Layered, Mark Fish's six-part series written alongside the works of Kai Rennes. On Gray Matter — brains projected onto layers of washi paper, and the gap between what a thing is and what it appears to be."
+excerpt: "The second text in Layered, Mark Fish's five-part series written alongside the works of Kai Rennes. On Gray Matter — brains projected onto layers of washi paper, and the gap between what a thing is and what it appears to be."
 cover: /assets/images/exhibitions/kai-rennes-gray-matter.jpg
 cover_caption: "Kai Rennes, Gray Matter (2019), video projected on layers of Japanese washi paper. Youkobo Art Space, Tokyo, 2019."
 ---
 
-*Part III of the series* [Layered: Mark Fish on the Works of Kai Rennes](/magazine/reflections/layered-mark-fish-on-kai-rennes/) *· Week 2*
+*Part 2 of 5 ·* [Layered](/magazine/reflections/layered-mark-fish-on-kai-rennes/)
 
 [View Kai Rennes' Gray Matter →](https://www.32gray.com/gray-matter)
 
@@ -21,7 +21,7 @@ About this text: in *Gray Matter* we look at layers of washi paper and see a bra
 
 Mark Fish is the pen name of a writer and curator, artist and researcher. He signs with it deliberately — in a series about faces erased by the flash of their own self-portraits, the pen name is not a disguise but the first layer of the work.
 
-Previously in Layered: [the series introduction](/magazine/reflections/layered-mark-fish-on-kai-rennes/) · [II. The Nuance That Cannot Be Seen — DASEIN](/magazine/reflections/the-nuance-that-cannot-be-seen-dasein/)
+Previously in Layered: [the series introduction](/magazine/reflections/layered-mark-fish-on-kai-rennes/) · [1. The Nuance That Cannot Be Seen — DASEIN](/magazine/reflections/the-nuance-that-cannot-be-seen-dasein/)
 
 ## (Gray) MATTER
 
@@ -41,7 +41,7 @@ What exists, exists independently of how it appears. The blanket is the same in 
 
 What is solid is only visible on thin layers of the virtual- the repeating surfaces of space that are virtual only by the virtue of the fact that we take them one at a time, as change. The Notion is as solid as the matter appears to it. Matter is too close to the mirror, for its reflection to differentiate itself from itself, to go with the mirror metaphor. When what in front of the mirror is too close to it, its reflection cannot differentiate itself from itself. The mirror effect is lost, and the formation of identity is finished. The matter surfaces from the mirror itself. The mirror, the thing that differentiates the same between itself, produces a single matter- the change appears solid because it cannot reflect upon itself. It appears, surfaces as content, a thing to which change is implicit. And what is implicit, is what it is only in appearance. Hence the form has to have a minimum of distance from the mirror to reflect upon what it is not, for it has just become. Therefore, the hologram. Hologram is the infinite iteration of what is NOT, coming to the form of what is.
 
-*Next in Layered: (Here we are at the) Discourse of the Artist.*
+*Next in Layered: "Andromeda?"*
 
 ---
 

@@ -2,18 +2,18 @@
 title: "The Nuance That Cannot Be Seen — DASEIN"
 date: 2026-08-07
 section: Reflections
-excerpt: "The first text in Layered, Mark Fish's six-part series written alongside the paintings of Kai Rennes. On All Things Shining — hundreds of transparent layers, and what escapes the eye and can only be spoken."
+excerpt: "The first text in Layered, Mark Fish's five-part series written alongside the paintings of Kai Rennes. On All Things Shining — hundreds of transparent layers, and what escapes the eye and can only be spoken."
 cover: /assets/images/exhibitions/kai-rennes-all-things-shining.jpg
 cover_caption: "Kai Rennes, All Things Shining — hundreds of transparent layers of paint, the nuances of which cannot be reproduced in a photograph."
 ---
 
-*Part II of the series* [Layered: Mark Fish on the Works of Kai Rennes](/magazine/reflections/layered-mark-fish-on-kai-rennes/) *· Week 1*
+*Part 1 of 5 ·* [Layered](/magazine/reflections/layered-mark-fish-on-kai-rennes/)
 
 [View Kai Rennes' paintings →](https://www.32gray.com/paintings)
 
 ---
 
-Each week, VSG publishes one text by Mark Fish, written in response to a work by the artist Kai Rennes. These are not reviews and not explanations. Rennes paints in hundreds of transparent layers; Fish writes in them — the texts join the works as one more layer, and are best read the way the paintings are looked at: slowly, and without the ambition of full understanding.
+In this series, VSG publishes texts by Mark Fish, each written in response to a work by the artist Kai Rennes. These are not reviews and not explanations. Rennes paints in hundreds of transparent layers; Fish writes in them — the texts join the works as one more layer, and are best read the way the paintings are looked at: slowly, and without the ambition of full understanding.
 
 A brief key. Fish writes within Slavoj Žižek's reading of Hegel through Lacan, and three ideas run beneath every text. Lacan's three registers: the Imaginary (the world of images), the Symbolic (the world of language) and the Real (whatever escapes both) — art lives at their seams. The gaze: the artwork looks back at us, but without seeing; an artwork does not illustrate a thought, it is one. And Hegel's appearance: there is nothing hidden behind appearances, and that nothing is the point — which is why these texts contradict themselves on purpose; the truth is the movement between the two statements. The puns — DASEIN, the (w)hole, the GO(l)D bar — are not jokes but method: places where language thinks on its own. Confusion is a legitimate state in which to read these texts; it is the state they are written from.
 
