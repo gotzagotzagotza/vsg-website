@@ -91,6 +91,8 @@ The sea was here before any of the cultures that have tried to name it. It will 
 
 That posture is not available only to traditional practitioners. It is recoverable anywhere there is a body, a shore, and the willingness to stop looking for the postcard and start asking what is actually there. The sea has always been transmitting. Whether we are receiving is a different question — and an older one than we tend to think.
 
+*A series on shamanism and contemporary art: 1. [The Threshold](/magazine/reflections/the-threshold-artist-as-shaman/) · 2. The Sea That Cannot Die · 3. [The Lineage](/magazine/reflections/the-lineage/)*
+
 ---
 
 *Collecting one of these works means owning a numbered digital edition recorded on the Tezos blockchain — a way to hold the piece and support the work directly, with no gatekeeper in between. The essay and the images remain free to read and to look at; collecting is entirely optional. Tezos runs on a low-energy system, so unlike some blockchains its environmental cost is minimal — which matters for work made about the sea.*

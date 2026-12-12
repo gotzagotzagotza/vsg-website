@@ -121,6 +121,8 @@ For more than fifteen years, a large part of my practice has consisted of standi
 
 That sustained attention at the water's edge is its own kind of tuning, and the sea turns out to be one of the strongest frequencies I have ever tried to receive. But that is the subject of the next essay. For now it is enough to have named the resemblance and to have suggested where, in one artist's practice, it might lead.
 
+*A series on shamanism and contemporary art: 1. The Threshold · 2. [The Sea That Cannot Die](/magazine/reflections/the-sea-that-cannot-die/) · 3. [The Lineage](/magazine/reflections/the-lineage/)*
+
 ---
 
 *Gordana Zikic is an interdisciplinary artist, researcher, and curator based in Barcelona. Working across drawing, installation, performance, and painting, she explores the contemporary artist as a shaman-like figure — a mediator between worlds — grounded in her doctoral research at the Faculty of Fine Arts in Belgrade. Alongside her own artwork, she builds structures that support other artists, co-directing Belgrade Artist in Residence and Virtual Studio Groups, an international community of artists. [gordanazikic.wordpress.com](https://gordanazikic.wordpress.com) · [@gotza_gotza](https://www.instagram.com/gotza_gotza/)*
