@@ -49,4 +49,4 @@ If you are an artist, join it. If you are a collector, watch it — or help foun
 
 <a href="https://whatzartlab.com" target="_blank" rel="noopener"><img src="/assets/images/projects/whatzart/whatzart-lab-logo.jpg" alt="Whatzart Lab" style="width:50%;max-width:200px;"></a>
 
-*Gordana Zikic is an artist and researcher (Doctor of Arts, Belgrade) and co-founder of Whatzart Lab. Bosko Begovic is a conceptual artist, writer and technical builder, and co-founder of Whatzart Lab, where he leads the technical architecture. [whatzartlab.com](https://whatzartlab.com)*
+*Gordana Zikic is an artist and researcher (Doctor of Arts, Belgrade) and co-founder of Whatzart Lab. Bosko Begovic is a conceptual artist and writer, and co-founder of Whatzart Lab, where he leads the technical architecture. [whatzartlab.com](https://whatzartlab.com)*
