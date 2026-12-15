@@ -106,6 +106,7 @@ function baseTemplate({ title, description = '', body, activePage = '', canonica
       <a href="/magazine/"${activePage === 'magazine' ? ' class="active"' : ''}>Magazine</a>
       <a href="/projects/"${activePage === 'projects' ? ' class="active"' : ''}>Projects</a>
       <a href="/events/"${activePage === 'events' ? ' class="active"' : ''}>Exhibitions</a>
+      <a href="/salons/"${activePage === 'salons' ? ' class="active"' : ''}>Salons</a>
       <a href="/network/"${activePage === 'network' ? ' class="active"' : ''}>Network</a>
       <a href="/videos/"${activePage === 'videos' ? ' class="active"' : ''}>Videos</a>
       <a href="/resources/"${activePage === 'resources' ? ' class="active"' : ''}>Resources</a>
@@ -133,6 +134,7 @@ ${body}
         <li><a href="/magazine/">Magazine</a></li>
         <li><a href="/projects/">Projects</a></li>
         <li><a href="/events/">Exhibitions</a></li>
+        <li><a href="/salons/">Salons</a></li>
         <li><a href="/network/">Network</a></li>
         <li><a href="/resources/">Resources</a></li>
       </ul>
@@ -1611,6 +1613,38 @@ function buildResources() {
 
 // ---- SUPPORT PAGE ----
 
+function buildSalonsPage() {
+  const body = `
+<div class="page-hero">
+  <div class="container">
+    <p class="section-label">Salons</p>
+    <h1>Salons</h1>
+    <p class="intro">Open conversations for anyone curious about art and ideas. Each salon begins with a short, prepared talk by Gordana Zikic, Bosko Begovic, or both — and then opens into discussion with everyone in the room. Online, small groups, about 90 minutes.</p>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="container" style="max-width:720px">
+    <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.85;margin:0 0 1.25rem">The topics come from what we write in VSG Magazine and from fourteen years of running artist residencies: how artists live and choose uncertainty; color, material and the sacred; ancient knowledge and new machines; attention, time and memory; and who decides what art is worth.</p>
+    <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.85;margin:0 0 1.25rem">The first series, <em>Thresholds</em>, begins in January 2027. First salon: <em>Who Decides What Art Is Worth?</em> — date coming soon.</p>
+    <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.85;margin:0 0 2.5rem">Our Sunday sessions for artists remain free, as always. Salons are a separate, ticketed programme open to everyone.</p>
+
+    <div class="salons-signup" style="border:1px solid var(--gray-mid);padding:1.25rem 1.5rem">
+      <p class="section-label" style="margin-bottom:0.5rem">Stay informed</p>
+      <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.7;margin:0">Signup opening soon — write to <a href="mailto:virtualstudiogroups@gmail.com?subject=Salons" style="color:inherit;border-bottom:1px solid currentColor">virtualstudiogroups@gmail.com</a> to be told first.</p>
+    </div>
+  </div>
+</div>
+`;
+
+  return baseTemplate({
+    title: 'Salons',
+    description: 'VSG Salons — open online conversations about art and ideas, led by Gordana Zikic and Bosko Begovic. Small groups, about 90 minutes. First series, Thresholds, begins January 2027.',
+    body,
+    activePage: 'salons'
+  });
+}
+
 function buildSupportPage() {
   const monthlyTiers = [
     { name: 'Studio Circle', price: '€5', highlight: false },
@@ -2477,6 +2511,8 @@ function build() {
   // Support
   writeFile('dist/support/index.html', buildSupportPage());
   console.log('  ✓ support/index.html');
+  writeFile('dist/salons/index.html', buildSalonsPage());
+  console.log('  ✓ salons/index.html');
 
   // RSS feed
   const allArticles = [...exhibitions, ...booksAndIdeas, ...projectsResearch, ...reflections, ...presentations];

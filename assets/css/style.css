@@ -1682,3 +1682,41 @@ nav.main-nav a.active {
 
 .closing-credit strong { font-weight: 700; color: #333; }
 .closing-credit a { color: var(--accent); }
+
+
+/* Main menu: 11 items need more room than the 960px breakpoint gives.
+   Switch to the mobile menu below 1080px, tighten spacing up to 1280px. */
+@media (max-width: 1080px) {
+  .nav-toggle { display: flex; }
+
+  nav.main-nav {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 2px solid var(--black);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 1rem 1.5rem;
+    z-index: 99;
+  }
+
+  nav.main-nav.open { display: flex; }
+
+  nav.main-nav a {
+    padding: 0.75rem 0;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--gray-mid);
+  }
+}
+
+@media (min-width: 1081px) and (max-width: 1279px) {
+  nav.main-nav { gap: 1rem; }
+  nav.main-nav a { font-size: 0.74rem; letter-spacing: 0.04em; }
+}
