@@ -1720,3 +1720,48 @@ nav.main-nav a.active {
   nav.main-nav { gap: 1rem; }
   nav.main-nav a { font-size: 0.74rem; letter-spacing: 0.04em; }
 }
+
+/* Support card on magazine articles (see main.js) */
+.support-nudge {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 200;
+  max-width: 320px;
+  background: var(--white);
+  border: 2px solid var(--black);
+  padding: 1.1rem 1.25rem;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(1rem);
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+}
+.support-nudge.is-visible { opacity: 1; transform: translateY(0); }
+.support-nudge-text {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 0 0 0.9rem;
+  color: var(--black);
+}
+.support-nudge-actions { display: flex; align-items: center; gap: 1rem; }
+.support-nudge .btn { font-size: 0.75rem; padding: 0.55rem 1rem; }
+.support-nudge-close {
+  background: none;
+  border: none;
+  padding: 0.55rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gray-text);
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+}
+.support-nudge-close:hover, .support-nudge-close:focus-visible { color: var(--black); border-bottom-color: currentColor; }
+@media (max-width: 640px) {
+  .support-nudge { left: 1rem; right: 1rem; bottom: 1rem; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .support-nudge { transition: none; transform: none; }
+}

@@ -1647,16 +1647,16 @@ function buildSalonsPage() {
 
 function buildSupportPage() {
   const monthlyTiers = [
-    { name: 'Studio Circle', price: '€5', highlight: false },
-    { name: 'Patron', price: '€15', highlight: true },
-    { name: 'Inner Circle', price: '€40', highlight: false }
+    { name: 'Friend', price: '€5', highlight: false },
+    { name: 'Supporter', price: '€15', highlight: true },
+    { name: 'Patron', price: '€40', highlight: false }
   ];
 
   // Each row: [perk label, which tiers include it as booleans matching monthlyTiers order]
   const perkRows = [
-    ['Members-only studio visit video, each month/quarter', [true, true, true]],
-    ['A digital artwork dedicated to you, made by a rotating VSG artist', [false, true, true]],
-    ['Invite to a special online event, or a live VSG Sunday meeting', [false, false, true]]
+    ['A short video visit to a VSG artist\'s studio, made just for our supporters, every three months', [true, true, true]],
+    ['A digital artwork made for you by a VSG artist (a different artist each time)', [false, true, true]],
+    ['An invitation to a special online event, or to join a live VSG Sunday session as a guest', [false, false, true]]
   ];
 
   const checkCell = (included, highlight) => {
@@ -1679,7 +1679,7 @@ function buildSupportPage() {
   const ctaRow = `
     <tr class="support-table-cta-row">
       <td></td>
-      ${monthlyTiers.map(t => `<td class="${t.highlight ? 'support-table-highlight' : ''}"><a href="https://ko-fi.com/gotzagotza" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.75rem;padding:0.5rem 0.9rem">Join ${t.name}</a></td>`).join('')}
+      ${monthlyTiers.map(t => `<td class="${t.highlight ? 'support-table-highlight' : ''}"><a href="https://ko-fi.com/gotzagotza" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.75rem;padding:0.5rem 0.9rem">Support ${t.price}/mo</a></td>`).join('')}
     </tr>`;
 
   const body = `
@@ -1687,7 +1687,7 @@ function buildSupportPage() {
   <div class="container">
     <p class="section-label">Support</p>
     <h1>Support Virtual Studio Groups</h1>
-    <p class="intro">VSG is built by artists, for artists — a free, peer-run community with no institutional funding. If our Sunday meetings, magazine, and exhibitions have been useful to you, here are two ways to stay close and help keep it going.</p>
+    <p class="intro">VSG is built by artists, for artists — a free, peer-run community with no institutional funding. If you read the magazine, follow our exhibitions, or simply think this is worth keeping alive, here are a few ways to help.</p>
   </div>
 </div>
 
@@ -1708,8 +1708,8 @@ function buildSupportPage() {
       </div>
     </div>
 
-    <p class="section-label" style="margin-top:3.5rem;margin-bottom:0.5rem">Monthly Memberships</p>
-    <p style="font-family:var(--font-serif);font-size:0.9rem;color:var(--gray-text);margin-bottom:1.75rem">Each tier includes everything in the one below it.</p>
+    <p class="section-label" style="margin-top:3.5rem;margin-bottom:0.5rem">Monthly Support</p>
+    <p style="font-family:var(--font-serif);font-size:0.9rem;color:var(--gray-text);margin-bottom:1.75rem">For readers and friends who want to support VSG every month. This is not an artist membership: taking part in VSG, including the Sunday sessions, is always free. Each level includes everything in the one below it.</p>
 
     <div class="support-table-wrap">
       <table class="support-table">
