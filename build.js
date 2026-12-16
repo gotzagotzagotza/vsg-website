@@ -1656,7 +1656,7 @@ function buildSupportPage() {
   const perkRows = [
     ['A short video visit to a VSG artist\'s studio, made just for our supporters, every three months', [true, true, true]],
     ['A digital artwork made for you by a VSG artist (a different artist each time)', [false, true, true]],
-    ['An invitation to a special online event, or to join a live VSG Sunday session as a guest', [false, false, true]]
+    ['An invitation to a <a href="/salons/" style="color:inherit;border-bottom:1px solid currentColor">Salon</a> or a special online event, or to join a live VSG Sunday session as a guest', [false, false, true]]
   ];
 
   const checkCell = (included, highlight) => {
