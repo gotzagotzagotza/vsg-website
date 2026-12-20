@@ -1655,7 +1655,7 @@ function buildSupportPage() {
   // Each row: [perk label, which tiers include it as booleans matching monthlyTiers order]
   const perkRows = [
     ['A short video visit to a VSG artist\'s studio, made just for our supporters, every three months', [true, true, true]],
-    ['A digital artwork made for you by a VSG artist (a different artist each time)', [false, true, true]],
+    ['A digital artwork by Gordana Zikic, artist and co-founder of VSG, once a year', [false, true, true]],
     ['An invitation to a <a href="/salons/" style="color:inherit;border-bottom:1px solid currentColor">Salon</a> or a special online event, or to join a live VSG Sunday session as a guest', [false, false, true]]
   ];
 
@@ -1703,7 +1703,7 @@ function buildSupportPage() {
       <div class="support-card">
         <p class="section-label">One-Time</p>
         <h2>Buy VSG a Coffee</h2>
-        <p class="support-card-desc">Any amount, any time — goes directly toward hosting, artist honorariums, and event costs. You'll get a thank-you from us, and can be listed as a VSG supporter if you'd like.</p>
+        <p class="support-card-desc">Any amount, any time — goes towards the website, Zoom and future exhibitions. You'll get a thank-you from us, and can be listed as a VSG supporter if you'd like.</p>
         <a href="https://ko-fi.com/gotzagotza" target="_blank" rel="noopener" class="btn btn-primary">Support on Ko-fi</a>
       </div>
     </div>
