@@ -1555,6 +1555,7 @@ function buildResources() {
         { name: 'Resartis', url: 'https://resartis.org', desc: 'The global network of artist residencies. Search hundreds of open calls, programs, and opportunities worldwide.' },
         { name: 'TransArtists', url: 'https://www.transartists.org', desc: 'Information on artist residencies and exchanges — one of the most comprehensive databases available.' },
         { name: 'ArtConnect', url: 'https://www.artconnect.com', desc: 'Platform connecting artists with opportunities: residencies, open calls, exhibitions, and grants.' },
+        { name: 'CuratorSpace', url: 'https://www.curatorspace.com/opportunities', desc: 'Open calls for artists — exhibitions, commissions, residencies, awards and art fairs, searchable and updated daily.' },
       ]
     },
     {
@@ -1562,12 +1563,14 @@ function buildResources() {
       items: [
         { name: 'Creative Europe', url: 'https://culture.ec.europa.eu/creative-europe', desc: 'EU funding programme for the cultural and creative sectors. Supports projects, mobility, and co-productions.' },
         { name: 'Artsy Open Calls', url: 'https://www.artsy.net/articles/artsy-editorial-open-calls', desc: 'Regularly updated list of open calls for artists — exhibitions, prizes, residencies, and publications.' },
+        { name: 'ArtCurator', url: 'https://artcurator.org/en/grants/', desc: 'Curated database of international grants for artists, with deadlines, eligibility and funding details checked on the organisers\' own websites.' },
+        { name: 'On the Move', url: 'https://on-the-move.org/news', desc: 'The information network for cultural mobility: open calls, travel and mobility funding, and residencies for artists and cultural professionals.' },
       ]
     },
     {
       title: 'Artist Communities & Networks',
       items: [
-        { name: 'Virtual Studio Groups', url: 'https://virtualstudiogroups.github.io', desc: 'Our own peer community — Sunday meetings, artist interviews, and collective projects. You are already here.' },
+        { name: 'Virtual Studio Groups', url: 'https://virtualstudiogroups.com', desc: 'Our own peer community — Sunday meetings, artist interviews, and collective projects. You are already here.' },
         { name: 'AIR Exchange Network', url: 'https://airexchangenetwork.wordpress.com', desc: 'Sister site to VSG. A peer circle for residency organizers and artist-run space directors — monthly online meetings.' },
         { name: 'The Local AIR Valencia', url: 'https://thelocalairvalencia.weebly.com', desc: 'Artist-run workshop, gallery, and residency in Valencia, Spain. Founded by Dr. Theresa Wilshusen. Host of VSG\'s first exhibition in Spain.' },
       ]
