@@ -241,7 +241,7 @@ function buildHome(exhibitions, projects, events, presentations, reflections) {
       </div>
     </div>
     <div class="home-hero-image">
-      <img src="/assets/images/vsg-poster.jpg" alt="Virtual Studio Groups" loading="eager">
+      <img src="/assets/images/vsg-poster-zoom.jpg" alt="Virtual Studio Groups" loading="eager">
     </div>
   </div>
 </section>
@@ -323,7 +323,7 @@ function buildCommunity(aboutContent, meetings) {
         </div>
       </div>
       <div>
-        <img src="/assets/images/vsg-poster.jpg" alt="Virtual Studio Groups" loading="lazy" style="width:100%;height:auto;margin-bottom:1.5rem">
+        <img src="/assets/images/vsg-poster-zoom.jpg" alt="Virtual Studio Groups" loading="lazy" style="width:100%;height:auto;margin-bottom:1.5rem">
         <div style="border:1px solid var(--gray-mid);padding:1.5rem">
           <h3 style="font-size:1rem;font-weight:700;margin-bottom:0.75rem">Meeting details</h3>
           <p style="font-size:0.875rem;color:var(--gray-text);line-height:1.6">Every <strong>Sunday evening, 8 PM</strong> (European time). Online via video call. Open to artists, curators, cultural professionals, and art writers.</p>
@@ -373,33 +373,45 @@ function buildCommunity(aboutContent, meetings) {
   <div class="container">
     <p class="section-label">Sister Network</p>
     <h2 class="section-title">AIR Exchange Network</h2>
-    <p class="section-intro" style="max-width:640px;margin:0 auto 3rem">A parallel initiative — same principle of peer dialogue and sustained online community, but for a different circle: people who run, organize, or are building artist residencies and artist-run spaces.</p>
+    <p class="section-intro" style="max-width:640px;margin:0 auto 3rem">A monthly conversation for people who run residencies and artist-run spaces.</p>
 
     <div class="air-exchange-block">
       <div class="air-exchange-poster">
-        <img src="/assets/images/air-exchange-poster.jpg" alt="AIR Exchange Network" loading="lazy" style="width:100%;height:auto;display:block">
+        <img src="/assets/images/air-exchange-poster-zoom.jpg" alt="AIR Exchange Network" loading="lazy" style="width:100%;height:auto;display:block">
       </div>
       <div>
-        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">AIR Exchange Network is an international peer circle for residency organizers and artist-run space directors — and for those who are thinking about starting one and want support along the way.</p>
-        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">We meet online once a month to exchange experiences, share working methods, and discuss the questions many of us are facing: from sustainability and funding to artist care, programming, and the long-term impact of what we build.</p>
-        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1.5rem">This is different from directories, mailing lists, and institutional networks. It is a live, ongoing conversation — not a database, not a conference, not a broadcast channel. The value is in the dialogue itself.</p>
+        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">Running a space is often lonely. You make hundreds of small decisions, usually without anyone to ask, and a year later you find that someone else solved the same problem. We started this circle so that we can ask each other. Once a month, on the first Wednesday, we meet online, tell each other how it is going and try to help.</p>
+        <p class="section-label" style="margin:1.75rem 0 0.5rem">How it feels</p>
+        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">We are a small, friendly group. Nobody has to prepare anything or present anything, and you can listen if you prefer. We aim to leave each meeting with something you can use, even if it is a name, an idea or just the feeling that you are not the only one.</p>
+        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">If you miss a month, there is no need to catch up. Just come when you can.</p>
+        <p class="section-label" style="margin:1.75rem 0 0.5rem">When</p>
+        <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">The first Wednesday of every month at 19:00 CET (Barcelona), for about an hour, on Zoom. That is 18:00 UK, 20:00 Greece, 21:00 Turkey, 15:00 Argentina, 13:00 New York and 10:00 Los Angeles (winter times). The meeting may be recorded and written up, and nothing with your name goes out without your approval.</p>
+        <p style="font-family:var(--font-serif);font-size:0.9rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem"><em>In summer (from late March to late October), Turkey and Argentina do not change their clocks, so the meeting is at 20:00 in Turkey and 14:00 in Argentina. The other times stay the same.</em></p>
         <div class="air-exchange-meta">
-          <span class="air-exchange-meta-item">Monthly meetings — first Wednesday of each month, 18:00 CET</span>
-          <span class="air-exchange-meta-item">Online via Jitsi &nbsp;·&nbsp; Open to residency organizers and artist-run space directors</span>
           <span class="air-exchange-meta-item">Contact: virtualstudiogroups@gmail.com</span>
         </div>
         <a href="https://airexchangenetwork.wordpress.com" class="btn btn-primary" style="margin-top:1.75rem;display:inline-block" target="_blank" rel="noopener">Visit AIR Exchange Network →</a>
       </div>
       <div>
         <div style="border:1px solid var(--gray-mid);padding:2rem;background:white">
-          <p class="section-label" style="margin-bottom:1rem">Who is it for?</p>
-          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1rem">
-            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)">Residency organizers and artist-run space directors who want to share what they know and learn from others in similar contexts</li>
-            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)">Hybrid and experimental programs that mix production, exchange, education, and community in their own way</li>
-            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)">Emerging organizers in the early stages of developing a residency or artist-run space who need peer support and honest conversation</li>
-          </ul>
+          <p class="section-label" style="margin-bottom:1rem">Who comes</p>
+          <p style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);margin:0">People who run a residency, an artist-run space, a studio group, a project space or a collective, at any stage. Some of us have been doing this for more than ten years and some of us are only thinking about starting. All of us have something to give and something to ask.</p>
         </div>
       </div>
+    </div>
+
+    <div style="max-width:820px;margin:3.5rem auto 0">
+      <p class="section-label" style="margin-bottom:0.5rem">What we talk about</p>
+      <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">These questions come up again and again. They are always open, in any meeting.</p>
+      <ul style="list-style:none;padding:0;margin:1.25rem 0 1.5rem;display:flex;flex-direction:column;gap:1rem">
+            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)"><strong style="color:var(--black)">Space and place.</strong> How do we find a space and keep it? What can we do if we don't have a building? Could an empty shop work as a venue? When artists come to stay, where do they sleep, and who pays?</li>
+            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)"><strong style="color:var(--black)">Money.</strong> Where does funding come from, and what do we have to give up for it? How can we keep our independence? What does a show or an exchange really cost?</li>
+            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)"><strong style="color:var(--black)">People.</strong> How do we choose the artists we host and invite? What do we put in an open call and in our house rules so that nobody is surprised? What do we do when communication stops?</li>
+            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)"><strong style="color:var(--black)">Being seen.</strong> Where do we publish an open call? How do our artists become known beyond our city? Are fairs worth the cost? How long should a show stay up for people to see it?</li>
+            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)"><strong style="color:var(--black)">Working with others.</strong> How do we start an exchange with another space, in another country? Who can help us: other spaces, consulates, funders, networks?</li>
+            <li style="font-family:var(--font-serif);font-size:0.95rem;line-height:1.65;color:var(--gray-text);padding-left:1rem;border-left:2px solid var(--accent)"><strong style="color:var(--black)">Staying power.</strong> How much time can one person give, and for how long? When do we rest? What happens when it is time to hand a space on?</li>
+      </ul>
+      <p style="font-family:var(--font-serif);font-size:1rem;line-height:1.8;color:var(--gray-text);margin-bottom:1rem">We begin each meeting from one of these as a guide, so that there is a thread to follow, and the conversation goes wherever it needs to. If you have a different question, or something that is on your mind, bring it.</p>
     </div>
   </div>
 </div>
@@ -1493,12 +1505,12 @@ function buildNetwork() {
         <a href="https://airexchangenetwork.wordpress.com" class="btn btn-outline" target="_blank" rel="noopener">Visit AIR Exchange →</a>
       </div>
 
-      <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.8;color:var(--gray-text);margin-bottom:1.5rem">AIR Exchange Network is an international peer circle for residency organizers and artist-run space directors — and for those who are thinking about starting one and want support along the way.</p>
+      <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.8;color:var(--gray-text);margin-bottom:1.5rem">A monthly conversation for people who run residencies and artist-run spaces.</p>
 
-      <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.8;color:var(--gray-text);margin-bottom:1.5rem">We meet online once a month to exchange experiences, share working methods, and discuss the questions many of us are facing: from sustainability and funding to artist care, programming, and the long-term impact of what we build. This is a live, ongoing conversation — not a database, not a conference, not a broadcast channel.</p>
+      <p style="font-family:var(--font-serif);font-size:1.05rem;line-height:1.8;color:var(--gray-text);margin-bottom:1.5rem">Running a space is often lonely. You make hundreds of small decisions, usually without anyone to ask, and a year later you find that someone else solved the same problem. We started this circle so that we can ask each other. Once a month, on the first Wednesday, we meet online, tell each other how it is going and try to help.</p>
 
       <div class="network-meta">
-        <p>Monthly meetings — first Wednesday of each month, 18:00 CET. Online via Jitsi. Open to residency organizers and artist-run space directors.</p>
+        <p>The first Wednesday of every month at 19:00 CET (Barcelona), for about an hour, on Zoom. Read more about the circle on the <a href="/community/">Community page</a>.</p>
         <p style="margin-top:0.75rem"><strong>Contact:</strong> <a href="mailto:virtualstudiogroups@gmail.com">virtualstudiogroups@gmail.com</a></p>
       </div>
     </div>
@@ -1571,6 +1583,8 @@ function buildResources() {
       title: 'Artist Communities & Networks',
       items: [
         { name: 'Virtual Studio Groups', url: 'https://virtualstudiogroups.com', desc: 'Our own peer community — Sunday meetings, artist interviews, and collective projects. You are already here.' },
+        { name: 'Belgrade Artist in Residence (BAIR)', url: 'https://belgradeartistinresidence.wordpress.com', desc: 'Collaborator. Self-directed, tailor-made residency in Belgrade, Serbia, running since 2012, and the place where VSG began.' },
+        { name: 'Tarantula: Authors and Art', url: 'https://tarantulaauthorsandart.substack.com', desc: 'Collaborator. A magazine published from Stockholm by writer and editor Maja Milanovic, with interviews and essays on artists and writers.' },
         { name: 'AIR Exchange Network', url: 'https://airexchangenetwork.wordpress.com', desc: 'Sister site to VSG. A peer circle for residency organizers and artist-run space directors — monthly online meetings.' },
         { name: 'The Local AIR Valencia', url: 'https://thelocalairvalencia.weebly.com', desc: 'Artist-run workshop, gallery, and residency in Valencia, Spain. Founded by Dr. Theresa Wilshusen. Host of VSG\'s first exhibition in Spain.' },
       ]
