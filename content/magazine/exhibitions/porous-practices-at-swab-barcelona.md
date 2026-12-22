@@ -1,5 +1,5 @@
 ---
-title: "Porous Practices at Swab Barcelona"
+title: "Porous Practices: CasCaDas ArtSpace and VSG at Swab Barcelona"
 author: "Gordana Zikic and Bosko Begovic, Virtual Studio Groups"
 date: 2026-12-22
 section: Exhibitions and Encounters
